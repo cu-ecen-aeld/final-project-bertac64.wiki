@@ -1,15 +1,15 @@
 # Overview
-TBD: Add your project overview, including goals and motivation.
+Implementation of a Petalinux (Yocto) driver to get access to a RAM memory portion of the microzed board to be used as shared memory with the FPGA design.
 Include at least one block diagram showing all hardware components and interactions.
 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Xilinx petalinux 
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+TBD: Avnet Microzed board with Zynq7010/7020 fpga.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+TBD: I plan to source the hardware by myself.
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
@@ -33,11 +33,11 @@ ApplicationX code will be hosted in in a repository at [TBD]
 We request X additional repositories for application Y and Z.
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+N/A
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+bertac64
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
