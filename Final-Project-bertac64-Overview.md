@@ -1,6 +1,8 @@
 # Overview
 For my final project I will implement a driver to be used with the Avnet MicroZed™ boards to get access to a RAM memory block present on the board. This driver will allow to used that memory block as a dual port shared memory used by both the arm processor and the fpga design.
 
+![Block Diagram](../../../week1/disegno.png)
+
 ---
 
 # Target Build System
