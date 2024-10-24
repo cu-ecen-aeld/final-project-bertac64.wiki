@@ -17,9 +17,8 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     		| :heavy_plus_sign:  | bertac64              | [Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/1) |
-| Sprint 1     		| :x: 		        | bertac64              | [Linux program creation implementing a server-client communication](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/2) |
-| Sprint 1     		| :x:       		| bertac64              | [Software Commands implementation](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/3) |
-| Sprint 2     		| :x:       		| bertac64              | [FPGA simple design](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/4) |
-| Sprint 2     		| :x:       		| bertac64              | [Memory driver implementation](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/5) |
-| Sprint 3     		| :x:       		| bertac64              | [Integration of the driver and the server in Yocto Petalinux](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/6) |
+| Sprint 1     		| :heavy_plus_sign:  | bertac64              | [Petalinux Yocto Environment Setup](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/1) |
+| Sprint 1     		| :x: 		        | bertac64              | [Linux server program creation implementing a server-client communication](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/2) |
+| Sprint 2     		| :x:       		| bertac64              | [Software RAM Read/Write Commands implementation](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/3) |
+| Sprint 2     		| :x:       		| bertac64              | [Memory driver implementation](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/4) |
+| Sprint 3     		| :x:       		| bertac64              | [Integration of the driver and the server in Yocto Petalinux](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/5) |

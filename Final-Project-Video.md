@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of <bertac64> contribution to the AESD Final Project <processor-fpga shared memory driver for microzed board>
+This page provide's an overview of <bertac64> contribution to the AESD Final Project <shared memory driver for microzed board>
 
 # Video Outline
 See <TODO: insert link to video>
