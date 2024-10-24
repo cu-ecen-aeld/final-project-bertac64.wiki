@@ -48,7 +48,7 @@ No shared material
 
 # Source Code Organization
 
-Petalkinux Yocto Repository will be hosted at [TBD]
+Petalinux Yocto Repository will be hosted at https://github.com/bertac64/final-project-repository-bertac64
 
 Application code will be hosted in a repository at [TBD]
 
