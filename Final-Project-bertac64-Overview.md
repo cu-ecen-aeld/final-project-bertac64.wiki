@@ -14,9 +14,12 @@ MicroZed™ is a low-cost SOM that is based on the AMD Xilinx Zynq®-7000 SoC. I
 
 I plan to create a specific repository for the Xilinx Petalinux Yocto operative system environment and another repository for the software development.
 
-All the board documentation can be found at this address: 
+All the board documentation can be found at this address:
+
 https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/microzed
+
 Petalinux Documentation can be found at this address:
+
 https://docs.amd.com/r/en-US/ug1144-petalinux-tools-reference-guide
 
 I plan to source the hardware by myself.
