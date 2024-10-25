@@ -50,6 +50,7 @@ No shared material
 
 # Source Code Organization
 The source code organization is the following:
+
 The Petalinux working folder, containing the results of the compilation work, will be hosted at:
 https://github.com/bertac64/final-project-repository-bertac64
 
