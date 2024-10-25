@@ -39,7 +39,7 @@ I plan to use some contents covered in assignments 6 and 8, and the Linux Device
 ---
 
 # New Content
-The new content I plan to cover with my assignment is to use the principle of the circular buffer device adapting it to provide the access to a block of RAM present in the board RAM but that has been defined as not usable by the ARM microprocessor. In this way it is possible to create a memory having a double access: by the microprocessor and by the fpga. This allows a fast data transfer between the hardware and the software without the need to use the processor for the control of the data transfer.
+The new content I plan to cover with my assignment is to use the principle of the circular buffer device adapting it to provide the access to a block of RAM present in the board RAM but that has been defined as not usable by the ARM microprocessor. In this way it is possible to create a memory having a double access: by the microprocessor and by the fpga. This allows a fast data transfer between the hardware and the software without the need to use the processor for the control of the data transfer coming from the fpga IO.
 
 ---
 
