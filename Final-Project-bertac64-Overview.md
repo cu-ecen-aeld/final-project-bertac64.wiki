@@ -1,20 +1,20 @@
 # Overview
-For my final project I will implement a driver to be used with the Avnet MicroZed™ boards to get access to a RAM memory block present on the board. This driver will allow to used that memory block as a dual port shared memory used by both the arm processor and the fpga design.
+For my final project I will implement a driver to be used with the Avnet MicroZed™ boards to get access to a RAM memory block present on the board not enabled to be used as microprocessor RAM. This driver will allow to use that memory block as a dual port shared memory used by both the arm processor and the fpga design.
 
 ![Block Diagram](./disegno.png)
 
 ---
 
 # Target Build System
-AMD/Xilinx Petalinux 
+AMD/Xilinx Petalinux. It is a Yocto modified by Xilinx to be used on the FPGA soft processors or on the arm processors integrated in some FPGAs like the Zynq-7000.
 
 ---
 
 # Hardware Platform
-I plan to use the following hardware: Avnet Microzed board with Zynq7010/7020 fpga. 
-MicroZed™ is a low-cost SOM that is based on the AMD Xilinx Zynq®-7000 SoC. In addition to the Zynq-7000 SoC, the module contains the common functions and interfaces required to support the core of most SoC designs, including memory, configuration, Ethernet, USB, and clocks. On the bottom side of the module, MicroZed contains two 100-pin I/O headers that provide connection to two I/O banks on the programmable logic (PL) side of the Zynq-7000 SoC device. When plugged onto a user designed baseboard or carrier card, these 100-pin connectors provide connectivity between the Zynq-7000 SoC PL I/Os and the user circuits on the carrier card. MicroZed also includes on-board power regulation that supports 5 V input with an option to support 12 V input.
+I plan to use the following hardware: Avnet MicroZed™ board with Zynq7010/7020 fpga. 
+MicroZed™ is a low-cost SOM that is based on the AMD Xilinx Zynq®-7000 SoC. In addition to the Zynq-7000 SoC, the module contains the common functions and interfaces required to support the core of most SoC designs, including memory, configuration, Ethernet, USB, and clocks. On the bottom side of the module, MicroZed™ contains two 100-pin I/O headers that provide connection to two I/O banks on the programmable logic (PL) side of the Zynq-7000 SoC device. When plugged onto a user designed baseboard or carrier card, these 100-pin connectors provide connectivity between the Zynq-7000 SoC PL I/Os and the user circuits on the carrier card. MicroZed™ also includes on-board power regulation that supports 5V input with an option to support 12V input.
 
-I plan to create a specific repository for the Xilinx Petalinux Yocto operative system environment and another repository for the software development.
+I plan to use the project repository for the Xilinx Petalinux Yocto operative system and the software development.
 
 All the board documentation can be found at this address:
 
@@ -29,12 +29,12 @@ I plan to source the hardware by myself.
 ---
 
 # Open Source Projects Used
-N/A
+It is not foreseen to use other Open Source Projects. Petalinux is not an Open Source project.
 
 ---
 
 # Previously Discussed Content
-I plan to use some contents covered in previous assignments, lectures, or book sections as a basis for this project. In particular I plan to adapt the aesdchar driver to the needs I have: to get access to a block of SRAM not used as processor memory but present on the Microzed™ board.
+I plan to use some contents covered in assignments 6 and 8, and the Linux Device Driver Ed.3 book chapters from 1 to 6 as a basis for this project. In particular I plan to adapt the aesdchar driver to the needs I have: to get access to a block of RAM not used as processor memory but present on the Microzed™ board.
 
 ---
 
@@ -49,10 +49,11 @@ No shared material
 ---
 
 # Source Code Organization
+The source code organization is the following:
+The Petalinux working folder, containing the results of the compilation work, will be hosted at:
+https://github.com/bertac64/final-project-repository-bertac64
 
-Petalinux Yocto Repository will be hosted at https://github.com/bertac64/final-project-repository-bertac64
-
-Application code will be hosted in a repository at [TBD]
+The application code will be hosted in a specific forder of the Petalinux working folder hosted at https://github.com/bertac64/final-project-repository-bertac64
 
 ---
 
@@ -65,3 +66,5 @@ bertac64
 # Schedule Page
 Link to shared schedule wiki page:
 https://github.com/cu-ecen-aeld/final-project-bertac64/wiki/Final-Project-Assignment-Schedule
+Link to the final project schedule page:
+https://github.com/users/bertac64/projects/1/views/1
