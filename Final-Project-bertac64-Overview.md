@@ -67,5 +67,6 @@ bertac64
 # Schedule Page
 Link to shared schedule wiki page:
 https://github.com/cu-ecen-aeld/final-project-bertac64/wiki/Final-Project-Assignment-Schedule
+
 Link to the final project schedule page:
 https://github.com/users/bertac64/projects/1/views/1
