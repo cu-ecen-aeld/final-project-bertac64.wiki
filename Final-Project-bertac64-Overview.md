@@ -14,7 +14,7 @@ AMD/Xilinx Petalinux. It is a Yocto modified by Xilinx to be used on the FPGA so
 I plan to use the following hardware: Avnet MicroZed™ board with Zynq7010/7020 fpga. 
 MicroZed™ is a low-cost SOM that is based on the AMD Xilinx Zynq®-7000 SoC. In addition to the Zynq-7000 SoC, the module contains the common functions and interfaces required to support the core of most SoC designs, including memory, configuration, Ethernet, USB, and clocks. On the bottom side of the module, MicroZed™ contains two 100-pin I/O headers that provide connection to two I/O banks on the programmable logic (PL) side of the Zynq-7000 SoC device. When plugged onto a user designed baseboard or carrier card, these 100-pin connectors provide connectivity between the Zynq-7000 SoC PL I/Os and the user circuits on the carrier card. MicroZed™ also includes on-board power regulation that supports 5V input with an option to support 12V input.
 
-I plan to use the project repository for the Xilinx Petalinux Yocto operative system and the software development.
+I plan to use a project repository where to build the Xilinx Petalinux Yocto operative system, the driver and the server software development.
 
 All the board documentation can be found at this address:
 
@@ -29,17 +29,19 @@ I plan to source the hardware by myself.
 ---
 
 # Open Source Projects Used
-It is not foreseen to use other Open Source Projects. Petalinux is not an Open Source project.
+It is not foreseen to use other Open Source Projects than Yocto. Petalinux is not an Open Source project, but it is based on Yocto.
 
 ---
 
 # Previously Discussed Content
-I plan to use some contents covered in assignments 6 and 8, and the Linux Device Driver Ed.3 book chapters from 1 to 6 as a basis for this project. In particular I plan to adapt the aesdchar driver to the needs I have: to get access to a block of RAM not used as processor memory but present on the Microzed™ board.
+I plan to use some contents covered in assignments 6 and 8, and the Linux Device Driver Ed.3 book chapters from 1 to 6 as a basis for this project. In particular I plan to design my driver following the aesdchar driver design adapting it to the needs I have: to get access to a block of DDR3 RAM not used as processor memory RAM but present on the Microzed™ board.
 
 ---
 
 # New Content
-The new content I plan to cover with my assignment is to use the principle of the circular buffer device adapting it to provide the access to a block of RAM present in the board RAM but that has been defined as not usable by the ARM microprocessor. In this way it is possible to create a memory having a double access: by the microprocessor and by the fpga. This allows a fast data transfer between the hardware and the software without the need to use the processor for the control of the data transfer coming from the fpga IO.
+The new contents I plan to cover with my assignment are:
+1. use of linux into fpga integrated microprocessors
+2. create a device driver able to provide the access to a block of DDR3 RAM present in the FPGA based board RAM that has been defined as not usable by the ARM microprocessor. In this way it is possible to create a shared block of memory having a double access: by the microprocessor and by the fpga. This allows a fast data sharing between the hardware and the software without the need to use the processor to the control of the data transfer coming from the fpga peripherals.
 
 ---
 
@@ -54,7 +56,7 @@ The source code organization is the following:
 The Petalinux working folder, containing the results of the compilation work, will be hosted at:
 https://github.com/bertac64/final-project-repository-bertac64
 
-The application code will be hosted in a specific forder of the Petalinux working folder hosted at https://github.com/bertac64/final-project-repository-bertac64
+The application code (server and driver) will be hosted in a specific forder of the Petalinux working folder hosted at https://github.com/bertac64/final-project-repository-bertac64
 
 ---
 
