@@ -12,7 +12,7 @@ The video demonstrates:
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
+* create a compiled Petalinux project
 * Challenge 2
 * ...
 
