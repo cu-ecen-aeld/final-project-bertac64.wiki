@@ -33,7 +33,7 @@ I plan to source the hardware by myself.
 ---
 
 # Open Source Projects Used
-It is not foreseen to use other Open Source Projects than Yocto. Petalinux is not an Open Source project, but it is based on Yocto.
+At the beginning it was not foreseen to use other Open Source Projects than Yocto. Petalinux is not an Open Source project, but it is based on Yocto. Creating the server application I found more useful to use Eclipse 2024 as IDE to write the code and manage the server project.
 
 ---
 
