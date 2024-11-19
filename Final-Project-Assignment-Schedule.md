@@ -18,7 +18,7 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     		| :heavy_check_mark:  | bertac64              | [Petalinux compilation](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/1) |
-| Sprint 1     		| :heavy_plus_sign: 		        | bertac64              | [Linux server program creation implementing a server-client communication](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/2) |
-| Sprint 2     		| :x:       		| bertac64              | [Software RAM Read/Write Commands implementation](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/3) |
+| Sprint 1     		| :heavy_check_mark: 		        | bertac64              | [Linux server program creation implementing a server-client communication](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/2) |
+| Sprint 2     		| :heavy_plus_sign:       		| bertac64              | [Software RAM Read/Write Commands implementation](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/3) |
 | Sprint 2     		| :x:       		| bertac64              | [Memory driver implementation](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/4) |
 | Sprint 3     		| :x:       		| bertac64              | [Integration of the driver and the server in Petalinux](https://github.com/cu-ecen-aeld/final-project-bertac64/issues/5) |
