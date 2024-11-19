@@ -3,6 +3,10 @@ For my final project I will implement a driver to be used with the Avnet MicroZe
 
 ![Block Diagram](./disegno.png)
 
+At the moment the Sprint1 is completed. Sprint1 required the execution of two types of activity: the creation and compilation of a Petalinux (Yocto) project based on the microzed board and the creation of the core of a server software able to create a client server communication. This software will be installed, at the end of the project, in the petalinux source code to be used with the arm processor of the fpga present in the microzed board.
+
+Next Step: Sprint2
+
 ---
 
 # Target Build System
