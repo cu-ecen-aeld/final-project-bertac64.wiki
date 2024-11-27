@@ -19,7 +19,7 @@ Next Step: Sprint3
 ---
 
 # Target Build System
-AMD/Xilinx Petalinux. It is a Yocto modified by Xilinx to be used on the FPGA soft processors or on the arm processors integrated in some FPGAs like the Zynq-7000.
+AMD/Xilinx Petalinux 2023.2. It is a Yocto modified by Xilinx to be used on the FPGA soft processors or on the arm processors integrated in some FPGAs like the Zynq-7000.
 
 ---
 
@@ -66,10 +66,10 @@ No shared material
 # Source Code Organization
 The source code organization is the following:
 
-The Petalinux working folder, containing the results of the compilation work, will be hosted at:
+The Petalinux project working folder, named "mzsmd", containing the results of the compilation work, will be hosted at:
 https://github.com/bertac64/final-project-repository-bertac64
 
-The application code (server and driver) will be hosted in a specific forder of the Petalinux working folder hosted at https://github.com/bertac64/final-project-repository-bertac64
+The application code (server) will be hosted in a specific folder of the final project repository and named "epxcore" hosted at https://github.com/bertac64/final-project-repository-bertac64
 
 ---
 
