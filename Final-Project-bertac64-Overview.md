@@ -12,8 +12,7 @@ Filesystem compiled:
 
 QEMU boot screenshot:
 
-![qemu_boot](https://github.com/user-attachments/assets/58082865-b165-4747-98b3-6ed68e64c15d)
-
+![qemu_boot](https://github.com/user-attachments/assets/53719473-b647-4ffb-80d8-81660c745c11)
 
 Next Step: Sprint3
 
