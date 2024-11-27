@@ -6,8 +6,10 @@ For my final project I will implement a driver to be used with the Avnet MicroZe
 At the moment the Sprint1 is completed. Sprint1 required the execution of two types of activity: the creation and compilation of a Petalinux (Yocto) project based on the microzed board and the creation of the core of a server software able to create a client server communication. This software will be installed, at the end of the project, in the petalinux source code to be used with the arm processor of the fpga present in the microzed board.
 
 Sprint2 is completed. About the issue 3: the epxcore server program has been modified inplementing commands to interact with the microzed board (FPGA) allowing to rerad and write registers and memory. The program has been compiled and integrated into the petalinux filesystem. About the issue 4: the kernel module has been developed and integrated into the petalinux filesystem. The compiled filesystem has been tested on QEMU showing that both the module and the server application are loaded at the startup.
+
 Filesystem compiled:
 ![filesystem_compiled](https://github.com/user-attachments/assets/e658ea17-fde2-44b1-9226-7f715ca12cb3)
+
 QEMU boot screenshot
 ![qemu_boot](https://github.com/user-attachments/assets/7f138a7d-65d3-4c03-b642-2ed1a3998613)
 
