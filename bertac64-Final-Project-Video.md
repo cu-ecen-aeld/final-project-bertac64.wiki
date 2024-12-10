@@ -3,7 +3,7 @@
 This page provide's an overview of <bertac64> contribution to the AESD Final Project <shared memory driver for microzed board>
 
 # Video Outline
-See <TODO: insert link to video>
+See <https://www.dropbox.com/scl/fi/i9si6os4ko1zmru3z32yj/Final-Project-Video-bertac64.mp4?rlkey=qbqp88psd9gitccd3xuuw5eb9&dl=0>
 
 The video demonstrates:
 * The setup of the microzed board
