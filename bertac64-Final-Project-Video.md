@@ -18,8 +18,7 @@ My most difficult challenge when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+* work with buildroot and Yocto
+* create kernel drivers
 
 
