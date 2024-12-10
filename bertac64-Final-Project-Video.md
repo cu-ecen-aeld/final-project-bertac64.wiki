@@ -6,15 +6,15 @@ This page provide's an overview of <bertac64> contribution to the AESD Final Pro
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* The setup of the microzed board
+* How to Connect the microzed board with a client
+* Show that the connection is present and works
 
 ## Challenges
 My most difficult challenge when implementing this project were:
+* create the device in the filesystem 
 * create a compiled Petalinux project
-* Challenge 2
-* ...
+
 
 ## Lessons Learned
 The most important topics I learned from this project were:
