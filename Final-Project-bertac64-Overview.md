@@ -18,8 +18,9 @@ Sprint3 completed. The epxcore server is running properly on the hardware. It is
 Telnet communication with the board:
 ![telnet](https://github.com/user-attachments/assets/4b1090c5-aa9b-4701-adf4-7cb2a4c13825)
 
-SSH access to the board with check of the device presence:
+SSH access to the board with check of the "epsmdrv0" device presence:
 ![ssh](https://github.com/user-attachments/assets/86b8c6b6-270e-4469-af73-bb3a708ab621)
+The presence of the device says that the driver is up and works.
 
 This allows to state that the project is completed and that server and driver are runnung successfully.
 ---
