@@ -14,8 +14,14 @@ QEMU boot screenshot:
 
 ![qemu_boot](https://github.com/user-attachments/assets/53719473-b647-4ffb-80d8-81660c745c11)
 
-Next Step: Sprint3
+Sprint3 completed. The epxcore server is running properly on the hardware. It is possibler communicate with the board and have access to the memory shared with the fpga to trasfer easily the acquired data to the clients.
+Telnet communication with the board:
+![telnet](https://github.com/user-attachments/assets/4b1090c5-aa9b-4701-adf4-7cb2a4c13825)
 
+SSH access to the board with check of the device presence:
+![ssh](https://github.com/user-attachments/assets/86b8c6b6-270e-4469-af73-bb3a708ab621)
+
+This allows to state that the project is completed and that server and driver are runnung successfully.
 ---
 
 # Target Build System
@@ -24,7 +30,7 @@ AMD/Xilinx Petalinux 2023.2. It is a Yocto modified by Xilinx to be used on the 
 ---
 
 # Hardware Platform
-I plan to use the following hardware: Avnet MicroZed™ board with Zynq7010/7020 fpga. 
+I plan to use the following hardware: Avnet MicroZed™ board with Zynq7020 fpga. 
 MicroZed™ is a low-cost SOM that is based on the AMD Xilinx Zynq®-7000 SoC. In addition to the Zynq-7000 SoC, the module contains the common functions and interfaces required to support the core of most SoC designs, including memory, configuration, Ethernet, USB, and clocks. On the bottom side of the module, MicroZed™ contains two 100-pin I/O headers that provide connection to two I/O banks on the programmable logic (PL) side of the Zynq-7000 SoC device. When plugged onto a user designed baseboard or carrier card, these 100-pin connectors provide connectivity between the Zynq-7000 SoC PL I/Os and the user circuits on the carrier card. MicroZed™ also includes on-board power regulation that supports 5V input with an option to support 12V input.
 
 I plan to use a project repository where to build the Xilinx Petalinux Yocto operative system, the driver and the server software development.
@@ -55,6 +61,7 @@ I plan to use some contents covered in assignments 6 and 8, and the Linux Device
 The new contents I plan to cover with my assignment are:
 1. use of linux into fpga integrated microprocessors
 2. create a device driver able to provide the access to a block of DDR3 RAM present in the FPGA based board RAM that has been defined as not usable by the ARM microprocessor. In this way it is possible to create a shared block of memory having a double access: by the microprocessor and by the fpga. This allows a fast data sharing between the hardware and the software without the need to use the processor to the control of the data transfer coming from the fpga peripherals.
+3. This project allowed me to discover and use the platform devices and drivers. This item was not discussed during the course but it is very interesting.
 
 ---
 
